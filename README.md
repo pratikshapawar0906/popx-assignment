@@ -68,3 +68,71 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+PopX – React Assignment
+
+A pixel-perfect mobile app interface built using React + Tailwind CSS, with seamless navigation using React Router. The app is designed inside a fixed-size mobile mockup (375×812) centered on the webpage, mimicking a mobile application preview.
+
+Features
+Welcome Page – Intro & navigation options
+
+Signup Page – Form with validation and agency selection
+
+Login Page – Simple authentication simulation
+
+Dashboard Page – Logged-in success screen
+
+Account Settings Page – Profile UI with avatar + info
+
+Pixel-perfect Design – Centered mobile app interface
+
+Smooth Navigation – Handled with react-router-dom
+
+Tech Stack
+
+Frontend: React.js, Tailwind CSS
+
+Routing: React Router v6
+
+Deployment: Vercel
+
+PopX-App/
+│── src/
+│   ├── App.jsx
+│   ├── index.js
+│   ├── Components/
+│   │   └── Button.jsx
+│   ├── Pages/
+│   │   ├── Welcome.jsx
+│   │   ├── Signup.jsx
+│   │   ├── Login.jsx
+│   │   ├── Dashboard.jsx
+│   │   └── Account.jsx
+│── public/
+│── package.json
+│── tailwind.config.js
+│── README.md
+
+
+Clone the repository
+
+git clone https://github.com/your-username/popx-assignment.git
+cd popx-assignment
+
+
+Install dependencies
+
+npm install
+
+
+Run the development server
+
+npm run dev
+
+Author
+
+Pratiksha Govind Pawar
+
+ Pune, India
+ MERN Stack Developer
+
